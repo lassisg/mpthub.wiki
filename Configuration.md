@@ -6,9 +6,9 @@ The App configuration basically means input and output folder. The App saves thi
 We understand that the user may have a specific folder with result files (from ImageJ) and a different one for report files (from this App).
 The default configurations are:
 
-| Operating System | Input folder                 | Output folder                        |
-| ---------------- | ---------------------------- | ------------------------------------ |
-| Windows          | C:\\Users\\\<username>\\.mpt | C:\\Users\\\<username>\\.mpt\\export |
+| Operating System | Input folder                   | Output folder                          |
+| ---------------- | ------------------------------ | -------------------------------------- |
+| Windows          | `C:\\Users\\\<username>\\.mpt` | `C:\\Users\\\<username>\\.mpt\\export` |
 <!-- | Linux            | /home/\<username>/.mpt       | /home/\<username>/.mpt/export        | -->
 <!-- | Mac OS           | /Users/\<username>/.mpt      | /Users/\<username>/.mpt/export       | -->
 
