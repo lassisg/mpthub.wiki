@@ -8,7 +8,7 @@ The default configurations are:
 
 | Operating System | Input folder                   | Output folder                          |
 | ---------------- | ------------------------------ | -------------------------------------- |
-| Windows          | `C:\\Users\\\<username>\\.mpt` | `C:\\Users\\\<username>\\.mpt\\export` |
+| Windows          | `C:\Users\<username>\.mpt` | `C:\Users\<username>\.mpt\export` |
 <!-- | Linux            | /home/\<username>/.mpt       | /home/\<username>/.mpt/export        | -->
 <!-- | Mac OS           | /Users/\<username>/.mpt      | /Users/\<username>/.mpt/export       | -->
 
