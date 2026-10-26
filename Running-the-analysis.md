@@ -3,11 +3,11 @@ Under the 'Tools' menu, the 'Start analysis' sub-menu starts analysis. This sub-
 
 Disabled menu:
 
-![start_analysis-disabled](./docs/assets/Start_analysis-disabled.png "Start analysis (disabled)")
+![start_analysis-disabled](https://raw.githubusercontent.com/lassisg/mpthub/main/docs/assets/Start_analysis-disabled.png "Start analysis (disabled)")
 
 Enabled menu:
 
-![start_analysis-enabled](./docs/assets/Start_analysis-enabled.png "Start analysis (enabled)")
+![start_analysis-enabled](https://raw.githubusercontent.com/lassisg/mpthub/main//docs/assets/Start_analysis-enabled.png "Start analysis (enabled)")
 
 As the 'Start analysis' sub-menu, both 'Remove selected' and 'Clear summary' sub-menus are also enabled/disabled, according to data imported.
 
@@ -20,4 +20,4 @@ The app must process the data from those files and perform a series of calculati
 
 When the analysis process is complete, the status bar will show a message to inform the user.
 
-![analysis_complete](./docs/assets/Analysis_complete.png "Analysis complete")
+![analysis_complete](https://raw.githubusercontent.com/lassisg/mpthub/main//docs/assets/Analysis_complete.png "Analysis complete")
