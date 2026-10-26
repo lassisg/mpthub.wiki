@@ -7,3 +7,10 @@ The application relies on the following workflow:
 3. Video analysis (using ImageJ with Mosaic plugin);
 4. Data analysis (performed by this app and described below).
 
+## Documentation
+
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Importing files](Importing-files)
+- [Running the analysis](Running-the-analysis)
+- [Reports](Reports)
