@@ -1,0 +1,1 @@
+Download the latest version for your Operating System and use it. No need for installation.
