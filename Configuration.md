@@ -11,8 +11,8 @@ The default configurations are:
 | Operating System | Input folder                 | Output folder                        |
 | ---------------- | ---------------------------- | ------------------------------------ |
 | Windows          | C:\\Users\\\<username>\\.mpt | C:\\Users\\\<username>\\.mpt\\export |
-/*| Linux            | /home/\<username>/.mpt       | /home/\<username>/.mpt/export        |
-| macOS           | /Users/\<username>/.mpt      | /Users/\<username>/.mpt/export       |*/
+<!-- | Linux            | /home/\<username>/.mpt       | /home/\<username>/.mpt/export        | -->
+<!-- | Mac OS           | /Users/\<username>/.mpt      | /Users/\<username>/.mpt/export       | -->
 
 If those folders don't exist, they will be created at the first App use.
 _**The values are saved each time the user uses the App.**_
